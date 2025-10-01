@@ -312,3 +312,114 @@ a:hover {
     font-size: 16px;
     padding: 7px;
 }
+
+/* ================= Responsividade ================= */
+@media (max-width: 768px) {
+  /* Header */
+  header {
+    flex-direction: column;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  header a {
+    margin: 0.5rem 0;
+    width: 80%;
+  }
+
+  header img {
+    height: 120px;
+    margin-bottom: 1rem;
+  }
+
+  /* Títulos */
+  .titulo, .titulo-2 {
+    font-size: 40px;
+    padding: 1rem;
+  }
+
+  /* Seção sobre nós */
+  .somoso1i {
+    margin: 1rem;
+    padding: 1rem;
+  }
+
+  .somoso1i h1 {
+    font-size: 2.5rem;
+  }
+
+  .somoso1i p {
+    font-size: 1rem;
+  }
+
+  /* Imagens do podio */
+  .imagens-podio {
+    flex-direction: column;
+    margin-top: -50px;
+  }
+
+  .imagens-podio img {
+    max-width: 80%;
+    margin: 1rem 0;
+  }
+
+  /* Cards */
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .card {
+    flex: 1 1 90%;
+    max-width: 90%;
+  }
+
+  /* Opção de cartinhas */
+  .opcao-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .opcao-container img {
+    width: 100%;
+    max-width: 250px;
+  }
+
+  .opcao-texto h2 {
+    font-size: 1.3rem;
+  }
+
+  .opcao-texto p {
+    font-size: 1rem;
+  }
+
+  /* Footer */
+  .container {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .footer-content {
+    width: 100%;
+    margin-bottom: 2rem;
+  }
+
+  .footer-content p {
+    width: 100%;
+  }
+
+  .social-icons li {
+    display: block;
+    margin: 0.5rem 0;
+  }
+
+  .social-icons i {
+    font-size: 30px;
+  }
+
+  .bottom-bar p {
+    font-size: 14px;
+  }
+}
