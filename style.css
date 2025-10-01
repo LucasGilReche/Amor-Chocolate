@@ -404,6 +404,8 @@ a:hover {
   .footer-content {
     width: 100%;
     margin-bottom: 2rem;
+    justify-content: center;
+    align-items: center;
   }
 
   .footer-content p {
@@ -422,4 +424,12 @@ a:hover {
   .bottom-bar p {
     font-size: 14px;
   }
+
+footer img {
+    width: 100px;
+    height: auto; /* mantém a proporção da imagem */
+    display: block;
+    margin: 0 auto; /* centraliza horizontalmente */
+}
+
 }
